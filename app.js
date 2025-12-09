@@ -1,1 +1,1 @@
-console.log("Versión inicial de la aplicación");
+console.log("Arreglo de bug: datos corregidos");
