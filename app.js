@@ -1,1 +1,1 @@
-console.log("Versión inicial de la aplicación");
+console.log("Funcionalidad A: cargando datos...");
