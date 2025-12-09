@@ -1,1 +1,1 @@
-console.log("Funcionalidad A: cargando datos...");
+console.log("Arreglo de bug: datos corregidos");
