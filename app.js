@@ -1,0 +1,1 @@
+console.log("Versión inicial de la aplicación");
